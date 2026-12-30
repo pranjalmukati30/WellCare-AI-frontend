@@ -1,7 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
-import { MobileBottomNav } from "@/components/MobileBottomNav";
 import { Hero } from "@/components/sections/Hero";
 import { TrustMetrics } from "@/components/sections/TrustMetrics";
 import { ProblemStory } from "@/components/sections/ProblemStory";
@@ -38,7 +37,7 @@ function Index() {
   return (
     <div className="min-h-screen bg-background">
       <Header />
-      <main className="pb-24 md:pb-0">
+      <main>
         <Hero />
         <TrustMetrics />
         <ProblemStory />
@@ -51,7 +50,6 @@ function Index() {
         <FinalCTA />
       </main>
       <Footer />
-      <MobileBottomNav />
     </div>
   );
 }
