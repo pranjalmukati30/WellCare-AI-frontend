@@ -5,10 +5,10 @@ export interface Developer {
 }
 
 export const developers: Developer[] = [
-  { name: "Krishna Kaul", role: "Frontend Developer", email: "krishnakaul.ind@gmail.com" },
+  { name: "Krishna Kaul", role: "Frontend Developement &\nBusiness Analyst", email: "krishnakaul.ind@gmail.com" },
   {
     name: "Pranjal Mukati",
-    role: "Backend Development & End-to-End Integration",
+    role: "Backend Development &\nEnd-to-End Integration",
     email: "pranjalmukati5678@gmail.com",
   },
 ];

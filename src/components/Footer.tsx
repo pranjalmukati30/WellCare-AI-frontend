@@ -48,7 +48,7 @@ export function Footer() {
               {developers.map((developer) => (
                 <li key={developer.name}>
                   <p className="text-sm font-semibold text-foreground">{developer.name}</p>
-                  <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
+                  <p className="mt-1 whitespace-pre-line text-xs leading-relaxed text-muted-foreground">
                     {developer.role}
                   </p>
                 </li>
